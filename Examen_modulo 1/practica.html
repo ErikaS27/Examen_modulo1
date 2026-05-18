@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Semáforo</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- MENU -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">Examen Bootstrap</a>
+
+      <ul class="navbar-nav d-flex flex-row gap-3">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Teoría</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="practica.html">Práctica</a>
+        </li>
+      </ul>
+
+    </div>
+  </nav>
+
+  <div class="container text-center mt-5">
+
+    <h1 class="mb-5">
+      Simulador de Semáforo
+    </h1>
+
+    <!-- SEMAFORO -->
+    <div class="semaforo mx-auto p-4">
+
+      <div id="rojo" class="luz bg-danger"></div>
+
+      <div id="amarillo" class="luz bg-warning"></div>
+
+      <div id="verde" class="luz bg-success"></div>
+
+    </div>
+
+    <!-- BOTONES -->
+    <div class="mt-4">
+
+      <button class="btn btn-danger m-2" onclick="activarLuz('rojo')">
+        Luz Roja
+      </button>
+
+      <button class="btn btn-warning m-2" onclick="activarLuz('amarillo')">
+        Luz Amarilla
+      </button>
+
+      <button class="btn btn-success m-2" onclick="activarLuz('verde')">
+        Luz Verde
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

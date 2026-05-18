@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen Módulo I</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- MENU -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Examen Bootstrap</a>
+
+      <div>
+        <ul class="navbar-nav d-flex flex-row gap-3">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Teoría</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="practica.html">Práctica</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO -->
+  <div class="container mt-5">
+
+    <h1 class="text-center mb-5">
+      Parte Teórica React
+    </h1>
+
+    <div class="accordion" id="accordionExample">
+
+      <!-- Pregunta 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+            1. ¿Qué hace el hook useState?
+          </button>
+        </h2>
+
+        <div id="collapseOne" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+
+            <div class="card p-3">
+              <p>
+                El hook useState permite crear y manejar estados dentro de componentes funcionales en React.
+              </p>
+
+              <h5>Ejemplo:</h5>
+
+<pre>
+const [contador, setContador] = useState(0);
+
+function aumentar(){
+  setContador(contador + 1);
+}
+</pre>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Pregunta 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+            2. ¿Qué es un fragmento?
+          </button>
+        </h2>
+
+        <div id="collapseTwo" class="accordion-collapse collapse">
+          <div class="accordion-body">
+
+            <div class="card p-3">
+              <p>
+                Un fragmento en React se utiliza para agrupar varios elementos sin agregar nodos extras al HTML.
+              </p>
+
+<pre>
+<>
+  <h1>Título</h1>
+  <p>Texto</p>
+</>
+</pre>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Pregunta 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+            3. Diferencia entre useContext y useState
+          </button>
+        </h2>
+
+        <div id="collapseThree" class="accordion-collapse collapse">
+          <div class="accordion-body">
+
+            <div class="card p-3">
+              <p>
+                useState sirve para manejar estados dentro de un componente.
+              </p>
+
+              <p>
+                useContext permite compartir información entre varios componentes sin pasar props manualmente.
+              </p>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Pregunta 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+            4. Estructura básica de un componente funcional
+          </button>
+        </h2>
+
+        <div id="collapseFour" class="accordion-collapse collapse">
+          <div class="accordion-body">
+
+            <div class="card p-3">
+
+<pre>
+function MiComponente(){
+
+  return(
+    <div>
+      <h1>Hola Mundo</h1>
+    </div>
+  );
+
+}
+
+export default MiComponente;
+</pre>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
